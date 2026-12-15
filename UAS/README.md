@@ -104,13 +104,5 @@ erDiagram
     }
 ```
 
-Relasi `distribusi` ke `sekolah` dan `sppg`, `pengguna` ke `sekolah`, serta `umpan_balik` ke `pengguna` melintasi dua DBMS dan dijaga lewat salinan referensi serta validasi aplikasi atau ETL (digambarkan sebagai garis putus-putus di `docs/`).
+Relasi `distribusi` ke `sekolah` dan `sppg`, `pengguna` ke `sekolah`, serta `umpan_balik` ke `pengguna` melintasi dua DBMS dan dijaga lewat salinan referensi serta validasi aplikasi atau ETL.
 
-## Validasi Migrasi
-
-Jalankan `validasi/validasi.sql` di MySQL dan TiDB, lalu bandingkan hasilnya. Jumlah baris dan total `SUM(jumlah_porsi)` harus sama.
-
-## Catatan
-
-- Foreign key TiDB v7.5.1 masih eksperimental, dan TiDB tidak mendukung trigger.
-- Jangan menyimpan password asli atau kredensial di repositori.
