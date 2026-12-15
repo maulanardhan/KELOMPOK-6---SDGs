@@ -23,10 +23,8 @@ Mata kuliah Basis Data, D4 TRPL 1B, **Kelompok 6 "Windows"**.
 ```
 .
 ├── README.md
-├── mysql/        skema dan data awal MySQL
 ├── tidb/         skema tujuan dan skrip migrasi (migrasi.sql)
 ├── validasi/     skrip pemeriksaan hasil migrasi (validasi.sql)
-├── evidence/     screenshot bukti (SHOW CREATE TABLE, EXPLAIN, hasil migrasi)
 └── docs/         diagram ERD dan alur proses
 ```
 
